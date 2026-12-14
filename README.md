@@ -1,4 +1,4 @@
-# Prophecy: Daniel and the Revelation (Windows edition)
+# Prophecy - Daniel and the Revelation (Windows edition)
 A free prophecy app (Daniel and Revelation, Windows)
 
 ## About this app
