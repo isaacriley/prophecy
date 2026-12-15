@@ -6,7 +6,7 @@ This initial release runs Microsoft Windows 11
 
 ## Installation
 The app is easy to install.
-1. Down the Prophecy app from <a href="https://github.com/isaacriley/prophecy/releases/download/"> Releases <a/>
+1. Down the Prophecy app from <a href=["https://github.com/isaacriley/prophecy/releases/download/](https://github.com/isaacriley/prophecy/releases/download/v1.0.0/)"> Releases <a/>
 2. Save to directory of choice
 3. Click to open downloaded app and follow the instructions 
 
