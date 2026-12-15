@@ -2,7 +2,7 @@
 
 ## About this app
 This app offers an chapter by chapter exegesis, a detailed verse-by-verse exposition of the books of Daniel and the Revelation. 
-This initial release runs Microsoft Windows 11
+This initial release runs on Microsoft Windows
 
 ## Installation
 The app is easy to install.
