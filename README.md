@@ -19,5 +19,5 @@ To verify the integrity of your download, compare the SHA-256 hash of your file 
 | `Prophecy-1.0.0.msi` | `90D712002604AE45917632A184AB4FE36BA2C2EF54B52B7FC5B556025C5FC979` |
 
 ### How to Verify
-* **Windows (PowerShell):** `(Get-FileHash Prophecy-1.0.0.msi -Algorithm SHA256).Hash -eq 90D712002604AE45917632A184AB4FE36BA2C2EF54B52B7FC5B556025C5FC979"`
+* **Windows (PowerShell):** `(Get-FileHash Prophecy-1.0.0.msi -Algorithm SHA256).Hash -eq "90D712002604AE45917632A184AB4FE36BA2C2EF54B52B7FC5B556025C5FC979"`
 
