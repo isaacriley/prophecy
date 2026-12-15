@@ -7,8 +7,8 @@ This initial release runs on Microsoft Windows
 ## Installation
 The app is easy to install.
 1. Downlod the latest installer of the Prophecy app (an .msi file) from <a href="https://github.com/isaacriley/prophecy/releases/"> Releases <a/>
-2. Save to directory of choice
-3. Click to open downloaded app and follow the instructions 
+2. Save to the directory of choice
+3. Click to open downloaded app and follow the instructions on the screen
 
 ## Checksums (SHA-256)
 
