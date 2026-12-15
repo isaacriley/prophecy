@@ -1,3 +1,4 @@
+<meta name="google-site-verification" content="-Ec0dl2cR12tTkLamZkbpZI9Hf5yER8m7dSGwRcHejo" />
 # Prophecy - Daniel and the Revelation 
 
 ## About this app
