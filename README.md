@@ -6,7 +6,7 @@ This app offers an chapter by chapter exegesis, a detailed verse-by-verse exposi
 
 ## Installation
 The app is easy to install.
-1. Click to download Prophecy-1.0.0.msi
+1. Down the Prophecy app from 
 2. Save to directory of choice
 3. Click to open downloaded app and follow the instructions 
 
