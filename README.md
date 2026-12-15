@@ -1,5 +1,4 @@
-# Prophecy - Daniel and the Revelation (Windows edition)
-A free prophecy app (Daniel and Revelation, Windows)
+# Prophecy - Daniel and the Revelation 
 
 ## About this app
 This app offers an chapter by chapter exegesis, a detailed verse-by-verse exposition of the books of Daniel and the Revelation.
